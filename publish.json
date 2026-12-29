@@ -1,0 +1,17 @@
+{
+  "private_hosts": [],
+  "project": "andrewdhorowitz .github",
+  "public_urls": {
+    "demo": null,
+    "docs": null,
+    "interactive": null,
+    "site": null
+  },
+  "section": {
+    "blurb": ".github \u2014 Andrew Horowitz's personal GitHub profile repo: the profile README, shared community-health files, workflows, and repo standards docs.",
+    "family_visible": false,
+    "group": "shared-infrastructure",
+    "include": true
+  },
+  "status": "public"
+}
